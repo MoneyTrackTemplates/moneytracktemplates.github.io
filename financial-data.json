@@ -2,7 +2,7 @@
   "federal_banking": {
     "federal_funds_rate": {
       "value": 4.14,
-      "observation_date": "2026-12-14"
+      "observation_date": "2026-12-15"
     },
     "bank_prime_loan_rate": {
       "value": 7.25,
@@ -10,26 +10,26 @@
     },
     "interest_on_reserve_balances": {
       "value": 4.15,
-      "observation_date": "2026-12-16"
+      "observation_date": "2026-12-17"
     },
     "source": "Federal Reserve / FRED",
-    "last_updated": "2026-12-16T09:55:05+00:00"
+    "last_updated": "2026-12-17T02:38:20+00:00"
   },
   "treasury": {
     "three_month_rate": {
       "value": 4.39,
-      "observation_date": "2026-12-15"
+      "observation_date": "2026-12-16"
     },
     "two_year_rate": {
-      "value": 4.67,
-      "observation_date": "2026-12-15"
+      "value": 4.71,
+      "observation_date": "2026-12-16"
     },
     "ten_year_rate": {
-      "value": 4.84,
-      "observation_date": "2026-12-15"
+      "value": 4.9,
+      "observation_date": "2026-12-16"
     },
     "source": "U.S. Department of the Treasury",
-    "last_updated": "2026-12-16T09:55:05+00:00"
+    "last_updated": "2026-12-17T02:38:20+00:00"
   },
   "consumer_credit": {
     "total_consumer_credit": {
@@ -64,6 +64,6 @@
     },
     "source": "Federal Reserve / FRED",
     "release": "Consumer Credit (G.19)",
-    "last_updated": "2026-12-16T09:55:05+00:00"
+    "last_updated": "2026-12-17T02:38:20+00:00"
   }
 }
